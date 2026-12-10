@@ -12680,4 +12680,11 @@ improvedigital.com, 2573, RESELLER
 eyeconicspot.com, 4686, RESELLER
 toponad.com, 16530d0bcd62a3, RESELLER, 1d49fe424a1a456d
 showheroes.com, 6017, RESELLER
-adform.com, 2688, RESELLER, 9f5210a2f0999e32
+zerohop.network, 0h100162, DIRECT
+oko.uk, e2d3e33c-9911-477a-8ae2-f059870c67c0, RESELLER, b3511ffcafb23a32
+outbrain.com, 002084f3cc5242e7bbd2fb9a69e220a36a, RESELLER
+iion.io, 10371, RESELLER
+betweendigital.com, 47710, RESELLER
+ignitemediatech.com, pub_11158, RESELLER
+eskimi.com, 2020001344, RESELLER
+omni-dex.io, 100127, RESELLER
